@@ -804,6 +804,11 @@ interface KubernetesCluster {
   platformId: String @search(by: [hash])
 
   """
+  The ID of the Cloudflare tunnel the cluster's cloudflared runs.
+  """
+  cfTunnelId: String @search(by: [hash])
+
+  """
   The data center the cluster runs in.
   """
   dataCenter: DataCenter!
