@@ -34,6 +34,10 @@ what changed. GitHub Release bodies are generated from this file, never the othe
 
 ### Added
 
+- **`cfTunnelId` on every cluster (schema v22):** the ID of the Cloudflare
+  tunnel its cloudflared runs, so a service can reach one cluster rather than
+  its data center's. Additive; apply v22 to DGraph on deploy.
+
 - **Kubernetes services can call orbital with their own ServiceAccount token.**
   A provider entry with `"principalType": "app"` makes every caller through it a
   service: never a user, named `app:<username claim>`, with its role from the
